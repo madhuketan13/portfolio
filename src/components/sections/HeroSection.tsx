@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { profile } from '../../data/profile'
+import { profileSource } from '../../data/profileSource'
 import { Button } from '../ui/Button'
 import { CodeEditor } from './CodeEditor'
 import styles from './HeroSection.module.css'
@@ -19,7 +20,7 @@ export function HeroSection() {
             Explore my projects
           </Button>
         </div>
-        <CodeEditor />
+        <CodeEditor title="PROFILE EDITOR" path="PORTFOLIO / SRC" filename="about.ts" lines={profileSource} />
       </div>
       <div className={styles.cue}>
         <Link to="/#work" className={styles.cueLink}>

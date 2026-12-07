@@ -1,18 +1,17 @@
 .page {
-  --connect-gutter: clamp(20px, 5.72vw, 64px);
-  max-width: 1120px;
-  margin: auto;
+  width: 100%;
 }
-.nav, .preview > div { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.nav, .previewLabel { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .nav {
-  padding: 20px var(--connect-gutter);
+  padding: 20px var(--page-padding-x);
   border-bottom: 1px solid var(--color-border-card);
   color: var(--color-muted);
   font: 500 12px var(--font-mono);
 }
 .nav a { padding: 11px 14px; border: 1px solid var(--color-border-card); border-radius: 4px; font-size: 14px; color: var(--color-lime); }
-.overview { display: grid; gap: 32px; padding: 48px var(--connect-gutter); }
-.overview header { display: grid; gap: 14px; }
+.overview { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(32px, 4vw, 56px); padding: 48px var(--page-padding-x); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); align-items: center; gap: clamp(32px, 4vw, 64px); }
+.intro { display: grid; gap: 20px; max-width: 65ch; }
 .overview small, .facts dt { color: var(--color-pink); font: 500 12px var(--font-mono); }
 .overview h1 { font-size: clamp(46px, 7vw, 76px); font-weight: 900; letter-spacing: -.05em; line-height: 1.05; }
 .overview header p { color: var(--color-muted); font-size: clamp(18px, 2.1vw, 23px); line-height: 1.48; }
@@ -23,7 +22,10 @@
 }
 .facts dd { margin: 6px 0 0; font-size: 17px; line-height: 24px; }
 .preview { margin: 0; display: grid; gap: 12px; }
-.preview > div { font: 500 12px var(--font-mono); }
-.preview img { width: 100%; height: auto; border-radius: 6px; }
+.previewLabel { font: 500 12px var(--font-mono); }
+.reflection { display: grid; gap: 12px; border-top: 1px solid var(--color-border-card); padding-top: 28px; }
+.reflection h2 { font-size: clamp(26px, 3vw, 40px); letter-spacing: -.04em; }
+.reflection p { max-width: 68ch; color: var(--color-muted); font-size: 17px; line-height: 1.6; }
 .preview figcaption { color: var(--color-muted); font-size: 15px; line-height: 23px; }
 @media (max-width: 640px) { .facts { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .hero { grid-template-columns: minmax(0, 1fr); } }

@@ -1,4 +1,11 @@
+.motion {
+  transition:
+    transform 0.15s ease,
+    filter 0.15s ease;
+}
+
 .button {
+  composes: motion;
   display: inline-flex;
   align-items: center;
   border-radius: var(--radius-sm);
@@ -6,17 +13,14 @@
   font-weight: 500;
   font-size: 15px;
   white-space: nowrap;
-  transition:
-    transform 0.15s ease,
-    filter 0.15s ease;
 }
 
-.button:hover {
+.motion:hover {
   transform: translateY(-2px);
   filter: brightness(1.08);
 }
 
-.button:active {
+.motion:active {
   transform: translateY(0);
 }
 
@@ -43,11 +47,11 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .button {
+  .motion {
     transition: none;
   }
 
-  .button:hover {
+  .motion:hover {
     transform: none;
   }
 }

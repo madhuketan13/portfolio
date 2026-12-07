@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Madhuketan',
   wordmark: '</>  K10',
-  footerLabel: '</>  YOUR NAME',
+  footerLabel: '</>  K10',
   intro:
     'I’m a developer building across the web, backend, databases, and AI agents. Here’s a look at what I’m making, what I’m learning, and how it all comes together.',
   email: 'madhuketan.13@gmail.com',

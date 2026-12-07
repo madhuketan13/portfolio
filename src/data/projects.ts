@@ -31,7 +31,7 @@ export const projects: readonly Project[] = [
     description:
       'Practice typing code snippets and measure your speed in words per minute as you type.',
     tags: ['Typing test', 'WPM tracking'],
-    href: 'https://github.com/',
+    href: '/projects/codetype',
     preview: 'codeType',
   },
 ]
@@ -52,6 +52,6 @@ export const codeTypeSession = {
   remaining: ' a + b;',
   stats: [
     { label: 'WPM', value: '64' },
-    { label: 'ACC', value: '98%' },
+    { label: 'Errors', value: '2' },
   ],
 } as const

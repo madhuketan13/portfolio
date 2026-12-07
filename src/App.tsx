@@ -1,11 +1,12 @@
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import { RootLayout } from './layouts/RootLayout'
 import { HomePage } from './pages/HomePage'
-import { SchoolProjectPage } from './pages/SchoolProjectPage'
+import { ProjectDetailPage } from './pages/ProjectDetailPage'
 import { NotFoundPage } from './pages/NotFoundPage'
 
 const router = createBrowserRouter([
-  { path: '/projects/sri-sai-krupa', element: <SchoolProjectPage /> },
+  { path: '/projects/sri-sai-krupa', element: <ProjectDetailPage project="school" /> },
+  { path: '/projects/codetype', element: <ProjectDetailPage project="codeType" /> },
   {
     path: '/',
     element: <RootLayout />,
