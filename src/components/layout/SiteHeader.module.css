@@ -1,0 +1,43 @@
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 26px var(--page-padding-x);
+}
+
+.wordmark {
+  color: var(--color-pink);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 16px;
+  white-space: pre;
+}
+
+.links {
+  display: flex;
+  gap: 34px;
+}
+
+.link {
+  color: var(--color-text);
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 13px;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.link:hover {
+  color: var(--color-lime);
+}
+
+@media (max-width: 600px) {
+  .links {
+    gap: 16px;
+  }
+
+  .link {
+    font-size: 12px;
+  }
+}

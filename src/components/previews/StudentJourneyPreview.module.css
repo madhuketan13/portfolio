@@ -1,0 +1,84 @@
+.window {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  min-height: 189px;
+  padding: 17px 19px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-preview-border);
+  border-radius: var(--radius-md);
+}
+
+.titleBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+.name {
+  color: var(--color-pink);
+  font-size: 12px;
+  white-space: pre;
+}
+
+.caption {
+  color: var(--color-muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* Steps and arrow share one flex row so the arrow sits between the two cards. */
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 7px;
+}
+
+.stepGroup {
+  display: contents;
+}
+
+.step {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 12px 13px;
+  background: var(--color-surface-step);
+  border: 1px solid var(--color-border-card);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.number {
+  color: var(--color-pink);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.stepTitle {
+  color: var(--color-text);
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.stepCaption {
+  color: var(--color-muted);
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.arrow {
+  color: var(--color-pink);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 18px;
+}

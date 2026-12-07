@@ -1,0 +1,109 @@
+.editor {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 560px;
+  margin: 0;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.titleBar,
+.statusBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.titleBar {
+  padding: 15px 19px;
+  color: var(--color-muted);
+}
+
+.title {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: 12px;
+  white-space: pre;
+}
+
+.path {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.tabRow {
+  display: flex;
+  gap: 9px;
+  padding: 13px 19px;
+  font-family: var(--font-mono);
+}
+
+.tabLang {
+  color: var(--color-pink);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.tabName {
+  color: var(--color-text);
+  font-size: 13px;
+}
+
+.source {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 19px;
+  font-family: var(--font-mono);
+  line-height: 25px;
+  overflow-x: auto;
+}
+
+.line {
+  display: flex;
+  gap: 18px;
+  white-space: nowrap;
+}
+
+.lineNumber {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.code {
+  font-size: 15px;
+  white-space: pre;
+}
+
+.text {
+  color: var(--color-text);
+}
+
+.muted {
+  color: var(--color-muted);
+}
+
+.accent {
+  color: var(--color-pink);
+}
+
+.statusBar {
+  padding: 13px 19px;
+  font-size: 11px;
+  white-space: pre;
+}
+
+.branch {
+  color: var(--color-lime);
+  font-family: var(--font-mono);
+  font-weight: 500;
+}
+
+.encoding {
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+}

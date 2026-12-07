@@ -1,0 +1,26 @@
+/* Design tokens extracted from the Figma "Developer portfolio · Layout sketch" frame. */
+:root {
+  /* Colors */
+  --color-bg: #0b0b0b;
+  --color-surface: #151215;
+  --color-surface-step: #201a20;
+  --color-preview-bg: #1b141b;
+  --color-border: #343034;
+  --color-border-card: #393039;
+  --color-text: #f6f1f4;
+  --color-muted: #ada5ac;
+  --color-pink: #ff2da8;
+  --color-lime: #d4ff3f;
+  --color-preview-border: #63405b;
+  --color-contact-muted: #42142f;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Layout */
+  --page-padding-x: clamp(20px, 5.5556vw, 80px);
+  --radius-sm: 3px;
+  --radius-md: 7px;
+  --radius-lg: 8px;
+}
